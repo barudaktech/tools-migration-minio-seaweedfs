@@ -1,0 +1,15 @@
+{
+  "name": "$u",
+  "credentials": [
+    {
+      "access_key": "$ak",
+      "secret_key": "$sk"
+    }
+  ],
+  "actions": [
+    "Admin:$b"
+  ],
+  "policy_names": [
+    "$pol"
+  ]
+}

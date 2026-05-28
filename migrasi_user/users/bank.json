@@ -1,0 +1,15 @@
+{
+  "name": "bank",
+  "credentials": [
+    {
+      "access_key": "bank-accesskey",
+      "secret_key": "bank-secretkey"
+    }
+  ],
+  "actions": [
+    "Admin:bucket-bank"
+  ],
+  "policy_names": [
+    "policy-bank"
+  ]
+}

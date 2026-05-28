@@ -1,0 +1,2 @@
+bank:bank-accesskey:bank-secretkey:bucket-bank:policy-bank
+bank_dev:bank_dev-accesskey:bank_dev-secretkey:bucket-bank_dev,bucket-beta:policy-bank_dev

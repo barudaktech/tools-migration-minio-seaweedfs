@@ -1,0 +1,16 @@
+{
+  "name": "bank_dev",
+  "credentials": [
+    {
+      "access_key": "bank_dev-accesskey",
+      "secret_key": "bank_dev-secretkey"
+    }
+  ],
+  "actions": [
+    "Admin:bucket-bank_dev",
+    "Admin:bucket-beta"
+  ],
+  "policy_names": [
+    "policy-bank_dev"
+  ]
+}
